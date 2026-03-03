@@ -1,0 +1,119 @@
+.header {
+
+    
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 0;
+  
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    gap: 287px;
+}
+
+.header__logo img {
+    width: 72px;
+    height: 24px;
+    object-fit: cover;
+}
+
+.header__nav__list {
+    display: flex;
+    align-items: center;
+
+    gap: 32px;
+}
+
+.header__nav__list .item .item__link {
+    font-size: var(--fs-btn);
+    font-weight: 600;
+    color: var(--black);
+}
+.intro{
+    padding: 100px;
+}
+.intro__content{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.intro__content__title{
+    position: absolute;
+    top: 47%;
+left: 12%;
+font-size: var(--fs-content);
+font-weight: 600;
+color: var(--white);
+}
+.popular{
+    padding: 60px 0;
+}
+.popular__content{
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+.popular__content__title{
+    font-size: var(--fs-text);
+    font-weight: 600;
+    color: var(--black);
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+.popular__content__head{
+    
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.popular__content__head .card{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.popular__content__head .card .title{
+font-size: var(--fs-text);
+font-weight: 600;
+color: var(--black);
+}
+.popular__content__head .card .text{
+font-size: var(--small-text);
+font-weight: 400;
+color: var(--gray);
+}
+.popular__content__head .card .price{
+    font-size: var(--fs-text);
+    font-weight: 600;
+    color: var(--black);
+}
+.popular__content__down{
+    
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 118px;
+}
+.popular__content__down .card{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.popular__content__down .card .title{
+font-size: var(--fs-text);
+font-weight: 600;
+color: var(--black);
+}
+.popular__content__down .card .text{
+font-size: var(--small-text);
+font-weight: 400;
+color: var(--gray);
+}
+.popular__content__down .card .price{
+    font-size: var(--fs-text);
+    font-weight: 600;
+    color: var(--black);
+}

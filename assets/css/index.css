@@ -1,0 +1,370 @@
+.header {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 0;
+    z-index: 10;
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    gap: 287px;
+}
+
+.header__logo img {
+    width: 72px;
+    height: 24px;
+    object-fit: cover;
+}
+
+.header__nav__list {
+    display: flex;
+    align-items: center;
+
+    gap: 32px;
+}
+
+.header__nav__list .item .item__link {
+    font-size: var(--fs-btn);
+    font-weight: 600;
+    color: var(--white);
+}
+
+.intro {
+    background-image: url("../img/home/background__image.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-size: cover;
+    padding: 100px 0;
+    position: relative;
+
+}
+
+.intro__content {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    align-items: center;
+    margin-top: -10px;
+    position: relative;
+}
+
+.intro__content__title {
+    font-size: var(--fs-title);
+    font-weight: 600;
+    color: var(--white);
+    width: 60%;
+    text-align: center;
+}
+
+.intro__content__link {
+    padding: 20px;
+    background-color: var(--orange);
+    font-size: var(--fs-btn);
+    font-weight: 600;
+    color: var(--white);
+
+}
+
+.intro__content__line {
+    position: relative;
+}
+
+.intro__content__line img {
+    position: absolute;
+    top: -180px;
+    left: -280px;
+}
+
+.dot__sideboard {
+    position: absolute;
+    left: 33px;
+    top: 465px;
+}
+
+.dot__sofa {
+    position: absolute;
+    left: 460px;
+    bottom: -130px;
+}
+
+.dot__table {
+    position: absolute;
+    right: 480px;
+    bottom: -187px;
+}
+
+.dot__planter {
+    position: absolute;
+    right: 30px;
+    top: 550px;
+}
+
+.shop {
+    padding: 85px 0;
+}
+
+.shop__contnet {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 90px;
+}
+
+.shop__content__head {
+    display: flex;
+    justify-content: space-between;
+    gap: 700px;
+    align-items: center;
+    position: relative;
+}
+
+.shop__content__head img {
+    position: absolute;
+    top: 60px;
+    left: 140px;
+}
+
+.shop__content__head .title {
+    font-size: var(--fs-content);
+    font-weight: 600;
+    color: var(--black);
+    white-space: nowrap;
+}
+
+.shop__content__head .link {
+    font-size: var(--fs-btn);
+    font-weight: 600;
+    color: var(--black);
+    white-space: nowrap;
+}
+
+.swiper {
+    width: 100%;
+}
+
+.swiper .card {
+    padding: 20px;
+    background-color: #F1F1F1;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    height: 338px;
+
+}
+
+.swiper .card__title {
+    font-size: var(--fs-card);
+    font-weight: 600;
+    color: var(--black);
+}
+
+.weekend {
+    padding: 60px 0;
+}
+
+.weekend__content {
+    display: flex;
+    gap: 65px;
+}
+
+.weekend__content__img {
+    min-width: 300px;
+
+}
+
+.weekend__content__img img {
+    width: 100%;
+    flex: 1;
+}
+
+.weekend__content__el {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 54px;
+}
+
+.weekend__content__el .title {
+    font-size: var(--fs-content);
+    font-weight: 600;
+    color: var(--black);
+    width: 80%;
+}
+
+.weekend__content__el .text {
+    font-size: var(--fs-text);
+    font-weight: 400;
+    color: var(--gray);
+    width: 55%;
+}
+
+.weekend__content__el .link {
+    padding: 20px;
+    background-color: var(--orange);
+    font-size: var(--fs-btn);
+    font-weight: 600;
+    color: var(--white);
+}
+
+.banner {
+    padding: 100px 0;
+    background-image: url("../img/home/banner__background.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 24px;
+
+
+
+}
+
+.banner__contnet {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    padding: 70px;
+    position: relative;
+}
+
+.banner__content__title {
+    position: absolute;
+    left: 104px;
+    top: -20px;
+    font-size: var(--fs-content);
+    font-weight: 600;
+    color: var(--white);
+    width: 20%;
+}
+
+.banner__content__link {
+    position: absolute;
+top: 170px;
+left: 104px;
+padding: 20px;
+background-color: var(--orange);
+font-size: var(--fs-btn);
+font-weight: 600;
+color: var(--white);
+}
+/* GLOBAL FIX */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =====================
+   1024px
+===================== */
+@media (max-width: 1024px) {
+
+    .header .container {
+        gap: 80px;
+    }
+
+    .shop__content__head {
+        gap: 40px;
+    }
+
+    .shop__content__head .title {
+        white-space: normal;
+    }
+
+    .weekend__content {
+        gap: 30px;
+    }
+
+    .banner__content__title {
+        width: 50%;
+    }
+}
+
+
+/* =====================
+   768px
+===================== */
+@media (max-width: 768px) {
+
+    .header {
+        padding: 20px 0;
+    }
+
+    .header .container {
+        gap: 30px;
+    }
+
+    .header__nav__list {
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .intro__content__title {
+        width: 90%;
+        font-size: 28px;
+    }
+
+    /* Absolute dotlarni faqat yashiramiz */
+    .intro__content__dots {
+        display: none;
+    }
+
+    .shop__content__head {
+        gap: 20px;
+    }
+
+    .weekend__content {
+        flex-direction: column;
+    }
+
+    .weekend__content__el .title,
+    .weekend__content__el .text {
+        width: 100%;
+    }
+
+    .banner__content__title {
+        position: static;
+        width: 100%;
+    }
+
+    .banner__content__link {
+        position: static;
+        margin-top: 20px;
+    }
+}
+
+
+/* =====================
+   480px
+===================== */
+@media (max-width: 480px) {
+
+    .intro__content__title {
+        font-size: 22px;
+    }
+
+    .shop__content__head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .swiper .card {
+        height: auto;
+    }
+
+    .footer .container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+}
